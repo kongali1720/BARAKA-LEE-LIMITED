@@ -1,7 +1,5 @@
 # BARAKAH LEE LIMITED — Documentation Index
 
-This directory contains preliminary corporate, compliance, legal, risk and strategy documentation.
-
 ## Corporate
 - [Corporate Structure](corporate/CORPORATE-STRUCTURE.md)
 - [Shareholders Agreement — Heads of Terms](corporate/SHAREHOLDERS-AGREEMENT-HEADS-OF-TERMS.md)
@@ -19,11 +17,20 @@ This directory contains preliminary corporate, compliance, legal, risk and strat
 ## Risk
 - [Enterprise Risk Register](risk/RISK-REGISTER.md)
 
-## Strategy
+## Business Plan
+- [Master Business Plan 2027–2028](business-plan/MASTER-BUSINESS-PLAN-2027-2028.md)
+
+## Financial
+- [Financial Feasibility Model](financial/FINANCIAL-FEASIBILITY-MODEL.md)
+- [Business Division Budget](financial/BUSINESS-DIVISION-BUDGET.md)
+- [Financial Scenario Analysis](financial/FINANCIAL-SCENARIO-ANALYSIS.md)
+
+## Investor Relations
+- [Investor Presentation Outline](investor/INVESTOR-PRESENTATION-OUTLINE.md)
+
+## Implementation Strategy
 - [24-Month Business Implementation Plan](strategy/BUSINESS-IMPLEMENTATION-PLAN.md)
 
-## Document Status
+---
 
-These materials are planning documents. They do not establish incorporation, regulatory approval, accreditation, licences, contracts, financing or government endorsement.
-
-Legal and regulatory documents must be reviewed by qualified counsel in the relevant jurisdiction before adoption or external reliance.
+**Document status:** Preliminary planning materials. They do not establish company incorporation, licences, accreditation, financing, contracts or guaranteed business performance.
