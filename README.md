@@ -12,6 +12,16 @@
 
 # BARAKAH LEE LIMITED
 
+<!-- KONGALI1720 ECOSYSTEM BADGES START -->
+<p align="center">
+
+[![KONGALI1720](https://img.shields.io/badge/KONGALI1720-Official%20GitHub%20Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kongali1720)
+[![KONGPAY](https://img.shields.io/badge/KONGPAY-Visit%20Platform-32CD32?style=for-the-badge&logo=googlechrome&logoColor=black)](https://kongali1720.co.id./kongpay)
+
+</p>
+<!-- KONGALI1720 ECOSYSTEM BADGES END -->
+
+
 ### AFRICAN DIGITAL SOVEREIGNTY · TECHNOLOGY INFRASTRUCTURE · INNOVATION
 
 **BUILDING AFRICA'S DIGITAL FUTURE**
