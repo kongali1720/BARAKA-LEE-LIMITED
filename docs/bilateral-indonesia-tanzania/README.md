@@ -107,3 +107,5 @@ All project costs, capacities, locations, schedules and benefits remain subject 
 
 **Document owner:** BARAKA LEE LIMITED — proposed initiative  
 **Version:** 0.1.0 — December 2026
+
+- [ICTC Introductory Letter](12-ICTC-INTRODUCTORY-LETTER.md)
