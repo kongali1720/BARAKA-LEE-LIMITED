@@ -21,6 +21,7 @@
 - [Master Business Plan 2027–2028](business-plan/MASTER-BUSINESS-PLAN-2027-2028.md)
 
 ## Financial
+- [Master Capital Expenditure & Operating Budget](financial/MASTER-CAPITAL-EXPENDITURE-AND-OPERATING-BUDGET.md)
 - [Financial Feasibility Model](financial/FINANCIAL-FEASIBILITY-MODEL.md)
 - [Business Division Budget](financial/BUSINESS-DIVISION-BUDGET.md)
 - [Financial Scenario Analysis](financial/FINANCIAL-SCENARIO-ANALYSIS.md)
