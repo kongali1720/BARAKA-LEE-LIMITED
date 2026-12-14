@@ -73,3 +73,4 @@ Proposed bilateral digital, education, research and infrastructure cooperation i
 
 **Status:** Proposed initiative. No government endorsement or funding is implied.
 <!-- ITDPI-SECTION-END -->
+- [ITDPI Executive Concept Note](bilateral-indonesia-tanzania/13-ITDPI-EXECUTIVE-CONCEPT-NOTE.md)

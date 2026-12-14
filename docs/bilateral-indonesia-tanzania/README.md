@@ -109,3 +109,4 @@ All project costs, capacities, locations, schedules and benefits remain subject 
 **Version:** 0.1.0 — December 2026
 
 - [ICTC Introductory Letter](12-ICTC-INTRODUCTORY-LETTER.md)
+- [ITDPI Executive Concept Note](13-ITDPI-EXECUTIVE-CONCEPT-NOTE.md)
