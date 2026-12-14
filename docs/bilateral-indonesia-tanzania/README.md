@@ -115,3 +115,8 @@ All project costs, capacities, locations, schedules and benefits remain subject 
 ## Technical Study
 
 - [14. Digital Infrastructure Feasibility Study — Terms of Reference](14-DIGITAL-INFRASTRUCTURE-FEASIBILITY-STUDY-TOR.md)
+
+
+## Institutional Engagement
+
+- [15. Stakeholder Mapping & Institutional Engagement Matrix](15-STAKEHOLDER-MAPPING-INSTITUTIONAL-ENGAGEMENT.md)
