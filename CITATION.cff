@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use or reference this project, please cite it using this metadata."
+title: "BARAKAH LEE LIMITED — Integrated Technology and Digital Infrastructure Initiative"
+type: software
+authors:
+  - name: "BARAKAH LEE LIMITED Project Contributors"
+    affiliation: "BARAKAH LEE LIMITED project"
+date-released: "2026-12-14"
+version: "0.1.0"
+abstract: >
+  A conceptual initiative documenting integrated digital infrastructure,
+  education, software engineering, cybersecurity, fintech, telecommunications,
+  and technology services, with a strategic focus on Tanzania and Namibia.
+license: MIT
+repository-code: "https://github.com/kongali1720/BARAKA-LEE-LIMITED"

@@ -545,3 +545,18 @@ requiring professional feasibility, regulatory, and technical validation.
 - [Business Plan](docs/business-plan/MASTER-BUSINESS-PLAN-2027-2028.md)
 - [Financial Feasibility Model](docs/financial/FINANCIAL-FEASIBILITY-MODEL.md)
 
+
+---
+
+## Repository Governance & Policies
+
+- [MIT License — Source Code Scope](LICENSE)
+- [Repository Notice](NOTICE)
+- [Intellectual Property & Asset Usage](docs/legal/INTELLECTUAL-PROPERTY-NOTICE.md)
+- [Contributing Guidelines](CONTRIBUTING.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Security Policy](SECURITY.md)
+- [Support](SUPPORT.md)
+- [Citation Metadata](CITATION.cff)
+- [Changelog](CHANGELOG.md)
+
