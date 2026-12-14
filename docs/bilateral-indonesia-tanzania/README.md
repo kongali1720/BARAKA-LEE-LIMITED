@@ -110,3 +110,8 @@ All project costs, capacities, locations, schedules and benefits remain subject 
 
 - [ICTC Introductory Letter](12-ICTC-INTRODUCTORY-LETTER.md)
 - [ITDPI Executive Concept Note](13-ITDPI-EXECUTIVE-CONCEPT-NOTE.md)
+
+
+## Technical Study
+
+- [14. Digital Infrastructure Feasibility Study — Terms of Reference](14-DIGITAL-INFRASTRUCTURE-FEASIBILITY-STUDY-TOR.md)
