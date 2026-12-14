@@ -514,3 +514,34 @@ to open-source work.
 **KONGALI1720 — Open Source Ecosystem**
 
 </div>
+
+---
+
+## BARAKAH LEE ARCHITECTURAL MASTERPLAN
+
+<p align="center">
+  <img src="assets/images/architectural-master-design.png"
+       alt="BARAKAH LEE LIMITED Integrated Technology Campus"
+       width="100%">
+</p>
+
+**An integrated vision for technology, education, and digital infrastructure.**
+
+The proposed BARAKAH LEE LIMITED campus brings together a scalable data
+center, digital education facilities, a university pathway, technology
+innovation, cybersecurity operations, fintech engineering, telecommunications,
+and global business services.
+
+The concept is intended to support long-term digital capability development
+in Tanzania, with strategic ambitions extending to Namibia.
+
+This is a conceptual masterplan, not an approved construction or engineering
+design. Facility areas and capacity figures are preliminary assumptions
+requiring professional feasibility, regulatory, and technical validation.
+
+**Explore the documentation:**
+- [Architectural Masterplan](docs/architecture/ARCHITECTURAL-MASTERPLAN.md)
+- [Documentation Index](docs/README.md)
+- [Business Plan](docs/business-plan/MASTER-BUSINESS-PLAN-2027-2028.md)
+- [Financial Feasibility Model](docs/financial/FINANCIAL-FEASIBILITY-MODEL.md)
+
