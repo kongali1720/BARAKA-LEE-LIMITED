@@ -45,3 +45,10 @@
 
 - [Tanzania Digital Sovereignty Framework Integration](ecosystem/TANZANIA-DIGITAL-SOVEREIGNTY-INTEGRATION.md)
 - [Campus Zoning Plan](architecture/CAMPUS-ZONING-PLAN.md)
+
+---
+
+## Presidential and Institutional Engagement
+
+- [Presidential Strategic Executive Brief](investor-relations/PRESIDENTIAL-STRATEGIC-EXECUTIVE-BRIEF.md)
+
