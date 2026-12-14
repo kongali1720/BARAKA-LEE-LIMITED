@@ -40,3 +40,8 @@
 
 - [Architecture & Engineering Blueprint](architecture/ENGINEERING-BLUEPRINT.md)
 - [Architectural Masterplan](architecture/ARCHITECTURAL-MASTERPLAN.md)
+
+## Strategic Ecosystem Integration
+
+- [Tanzania Digital Sovereignty Framework Integration](ecosystem/TANZANIA-DIGITAL-SOVEREIGNTY-INTEGRATION.md)
+- [Campus Zoning Plan](architecture/CAMPUS-ZONING-PLAN.md)

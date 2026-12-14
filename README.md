@@ -560,3 +560,30 @@ requiring professional feasibility, regulatory, and technical validation.
 - [Citation Metadata](CITATION.cff)
 - [Changelog](CHANGELOG.md)
 
+
+---
+
+## TANZANIA DIGITAL SOVEREIGNTY FRAMEWORK — CONNECTED ECOSYSTEM
+
+BARAKAH LEE LIMITED and the Tanzania Digital Sovereignty Framework
+are maintained as separate but complementary initiatives.
+
+**Tanzania Digital Sovereignty Framework (TDSF)** provides a strategic
+policy and technical blueprint for sovereign DPI, permissioned blockchain,
+Zero-Trust cybersecurity, PKI, and digital interoperability.
+
+**BARAKAH LEE LIMITED** documents a proposed enterprise capability
+ecosystem for infrastructure, education, software, AI, cybersecurity,
+fintech technology, telecommunications, and digital services.
+
+### Explore both projects
+
+- [Tanzania Digital Sovereignty Framework](https://github.com/kongali1720/tanzania-digital-sovereignty-framework)
+- [TDSF Roadmap](https://github.com/kongali1720/tanzania-digital-sovereignty-framework/blob/main/ROADMAP.md)
+- [TDSF Governance](https://github.com/kongali1720/tanzania-digital-sovereignty-framework/blob/main/GOVERNANCE.md)
+- [BARAKAH LEE Ecosystem Integration](docs/ecosystem/TANZANIA-DIGITAL-SOVEREIGNTY-INTEGRATION.md)
+- [Campus Zoning Plan](docs/architecture/CAMPUS-ZONING-PLAN.md)
+
+This cross-reference does not imply government endorsement, institutional
+mandate, contract, procurement award, or confirmed partnership.
+Any future implementation requires lawful authorisation and formal review.
