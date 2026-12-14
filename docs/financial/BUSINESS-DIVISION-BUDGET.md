@@ -1,8 +1,8 @@
 # BARAKAH LEE LIMITED
 ## Business Division Budget Framework 2027–2028
 
-**Currency:** TBD  
-**Status:** Budget template — Quotations and assumptions required
+**Reporting currency:** USD  
+**Status:** Preliminary planning budget — Division allocations and quotations pending
 
 ## 1. Budgeting Principles
 
@@ -19,9 +19,23 @@ Every division must submit a separate budget containing:
 - Cash flow.
 - Funding requirements.
 
+## 1A. Overall Planning Budget Envelope
+
+**Preliminary total planning envelope: USD 108.56 million+**
+
+This represents more than IDR 2 trillion converted to USD and already includes the agreed 50% contingency allowance. Division budgets must not add a second blanket contingency.
+
+For each cost line, maintain:
+1. **Base estimate** — supported by quotations, engineering design or documented assumptions.
+2. **Contingency allocation** — the relevant share of the already-included 50% allowance.
+
+The sum of division budgets and central corporate costs must reconcile to the overall envelope. Do not invent allocations merely to exhaust the budget. Unallocated funds remain an unallocated planning reserve.
+
+This is not confirmed funding, cash available, company valuation, paid-up capital or a commitment to spend. Refresh the USD conversion when the underlying IDR estimate and exchange-rate source/date are confirmed.
+
 ## 2. Division Budget Register
 
-| Division | CAPEX | Monthly OPEX | Revenue target | Budget status |
+| Division | CAPEX (USD) | Monthly OPEX (USD) | Revenue target (USD) | Budget status |
 |---|---:|---:|---:|---|
 | Digital Education | TBD | TBD | TBD | Pending |
 | Data Center & Cloud | TBD | TBD | TBD | Feasibility required |

@@ -110,6 +110,12 @@ flowchart LR
 
 ## Slide 10 — Financial Model
 
+**Preliminary total planning budget: USD 108.56 million+**. This represents more than IDR 2 trillion converted to USD and already includes a 50% contingency allowance. Do not add another 50%.
+
+This is an early planning estimate, not confirmed funding, cash available, company valuation or an investor commitment. The USD conversion is indicative and must be refreshed using the final IDR estimate and agreed exchange-rate source/date.
+
+## Slide 10 — Financial Model
+
 The investor deck should include:
 - CAPEX by division.
 - OPEX by division.

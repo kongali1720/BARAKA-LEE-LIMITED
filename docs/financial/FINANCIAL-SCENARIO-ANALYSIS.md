@@ -2,7 +2,16 @@
 ## Financial Scenario Analysis Framework
 
 **Forecast period:** 2027–2028  
+**Reporting currency:** USD  
 **Status:** Scenario template — No financial outcomes assumed
+
+## 1A. Planning Envelope and Contingency Treatment
+
+The current preliminary total planning envelope is **USD 108.56 million+**. The estimate represents more than IDR 2 trillion converted to USD and **already includes the 50% contingency allowance**. No additional 50% should be added in any scenario.
+
+Scenario testing may change timing, scope, cost assumptions and cash requirements. Any revised total must identify whether it remains within the envelope or requires a separately approved revision.
+
+The USD figure is indicative and subject to validation against the final IDR estimate and agreed exchange-rate source/date. It is not confirmed funding, cash on hand, valuation, paid-up capital or guaranteed expenditure.
 
 ## 1. Purpose
 

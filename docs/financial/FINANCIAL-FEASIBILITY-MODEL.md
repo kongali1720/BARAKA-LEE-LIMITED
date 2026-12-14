@@ -1,8 +1,8 @@
 # BARAKAH LEE LIMITED
 # FINANCIAL FEASIBILITY MODEL 2027–2028
 
-**Currency:** To be selected (TZS, USD or reporting currency)  
-**Status:** Financial model template — Inputs pending  
+**Reporting currency:** USD  
+**Status:** Preliminary planning model — Detailed inputs and quotations pending  
 **Forecast period:** 24 months
 
 ---
@@ -30,7 +30,7 @@ Complete these inputs before calculating a final funding requirement.
 
 | Input | Value | Status |
 |---|---|---|
-| Reporting currency | TBD | Pending |
+| Reporting currency | USD | Set for planning and investor reporting |
 | Incorporation costs | TBD | Pending |
 | Legal and regulatory costs | TBD | Pending |
 | Office setup | TBD | Pending |
@@ -42,9 +42,9 @@ Complete these inputs before calculating a final funding requirement.
 | Education infrastructure CAPEX | TBD | Feasibility required |
 | BPO infrastructure CAPEX | TBD | Feasibility required |
 | Working capital | TBD | Pending |
-| Contingency | TBD | Pending |
+| Contingency | Included within the approved planning envelope; do not add again | Planning assumption |
 | Available founder capital | TBD | Pending |
-| External funding requirement | TBD | Pending |
+| Total planning budget envelope | USD 108.56 million+ | Preliminary estimate; includes 50% contingency |
 
 ## 3. Startup Capital Formula
 

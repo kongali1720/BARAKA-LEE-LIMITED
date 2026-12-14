@@ -231,6 +231,16 @@ flowchart TD
     A --> B --> C --> D --> E --> F --> G --> H
 ```
 
+## 10A. Preliminary Financial Planning Envelope
+
+The current preliminary total planning budget is **USD 108.56 million+**, representing more than IDR 2 trillion converted to USD. This amount already includes the agreed 50% contingency allowance; no second uplift is to be applied.
+
+This is a top-level planning envelope only. Division allocations must be developed from feasibility studies, supplier quotations, staffing plans, market validation, regulatory requirements and staged Board approvals.
+
+The USD conversion is indicative and must be refreshed when the underlying IDR estimate and exchange-rate source/date are confirmed.
+
+This is not evidence of available cash, secured financing, paid-up capital, company valuation, approved expenditure or guaranteed financial performance.
+
 ## 11. Key Performance Indicators
 
 - Incorporation and compliance milestones.
