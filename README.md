@@ -587,3 +587,39 @@ fintech technology, telecommunications, and digital services.
 This cross-reference does not imply government endorsement, institutional
 mandate, contract, procurement award, or confirmed partnership.
 Any future implementation requires lawful authorisation and formal review.
+
+---
+
+## Technology Campus — Visual Gallery
+
+The following conceptual visuals illustrate the proposed
+BARAKA LEE LIMITED technology campus and infrastructure vision.
+
+### Architectural Master Design
+
+![Architectural Master Design](assets/images/architectural-master-design.png)
+
+### Integrated Technology Campus
+
+![Integrated Technology Campus](assets/images/integrated-technology-campus.png)
+
+### Campus Zoning & Engineering Concept
+
+![Campus Zoning and Engineering Concept](assets/images/campus-zoning-engineering.png)
+
+### Technology Campus Masterplan — Concept 1
+
+![Technology Campus Masterplan 1](assets/images/campus-masterplan-1.png)
+
+### Technology Campus Masterplan — Concept 2
+
+![Technology Campus Masterplan 2](assets/images/campus-masterplan-2.png)
+
+### Neon Green Technology Campus Concept
+
+![Neon Green Technology Campus](assets/images/neon-green-campus-masterplan.png)
+
+---
+
+<sub>Note: These images are conceptual planning illustrations, not approved construction drawings, engineering specifications, or regulatory-approved site plans. All dimensions, capacities, layouts, and infrastructure specifications require professional feasibility studies and validation.</sub>
+
