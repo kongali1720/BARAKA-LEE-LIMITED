@@ -35,3 +35,8 @@
 ---
 
 **Document status:** Preliminary planning materials. They do not establish company incorporation, licences, accreditation, financing, contracts or guaranteed business performance.
+
+## Architecture & Engineering
+
+- [Architecture & Engineering Blueprint](architecture/ENGINEERING-BLUEPRINT.md)
+- [Architectural Masterplan](architecture/ARCHITECTURAL-MASTERPLAN.md)
