@@ -52,3 +52,24 @@
 
 - [Presidential Strategic Executive Brief](investor-relations/PRESIDENTIAL-STRATEGIC-EXECUTIVE-BRIEF.md)
 
+
+<!-- ITDPI-SECTION-START -->
+## Indonesia–Tanzania Digital Partnership Initiative (ITDPI)
+
+Proposed bilateral digital, education, research and infrastructure cooperation initiative.
+
+- [ITDPI Overview](bilateral-indonesia-tanzania/README.md)
+- [Strategic Foundation](bilateral-indonesia-tanzania/01-STRATEGIC-FOUNDATION.md)
+- [Bilateral Cooperation Framework](bilateral-indonesia-tanzania/02-BILATERAL-COOPERATION-FRAMEWORK.md)
+- [ICTC Institutional Engagement](bilateral-indonesia-tanzania/03-ICTC-INSTITUTIONAL-ENGAGEMENT.md)
+- [Digital Human Capital](bilateral-indonesia-tanzania/04-DIGITAL-HUMAN-CAPITAL-PROGRAM.md)
+- [Digital Infrastructure Strategy](bilateral-indonesia-tanzania/05-DIGITAL-INFRASTRUCTURE-STRATEGY.md)
+- [Technology Transfer and Research](bilateral-indonesia-tanzania/06-TECHNOLOGY-TRANSFER-AND-RESEARCH.md)
+- [Investment and Feasibility](bilateral-indonesia-tanzania/07-INVESTMENT-AND-FEASIBILITY.md)
+- [Governance and Compliance](bilateral-indonesia-tanzania/08-GOVERNANCE-AND-COMPLIANCE.md)
+- [12-Month Implementation Roadmap](bilateral-indonesia-tanzania/09-12-MONTH-IMPLEMENTATION-ROADMAP.md)
+- [Monitoring and Impact Framework](bilateral-indonesia-tanzania/10-MONITORING-AND-IMPACT-FRAMEWORK.md)
+- [Presidential Strategic Brief](bilateral-indonesia-tanzania/11-PRESIDENTIAL-STRATEGIC-BRIEF.md)
+
+**Status:** Proposed initiative. No government endorsement or funding is implied.
+<!-- ITDPI-SECTION-END -->
